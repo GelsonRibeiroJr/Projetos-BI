@@ -17,7 +17,7 @@ Sou Analista de Dados e atuo com Power BI, SQL Server e integrações com ERP no
 | Projeto | Contexto | Ferramentas | Status |
 |---|---|---|---|
 | [🌦️ Análise Climática no RS via sensores IoT](#analise-climatica) | Uniasselvi — Imersão Profissional: Banco de Dados e IoT (2025) | Power BI, Power Query | ✅ Concluído |
-| Projetos SQL | Consultas analíticas (CTEs, window functions) | SQL Server / Oracle | 🔜 Em breve |
+| [🏥 Banco de dados relacional — hospital de 600 leitos](https://github.com/GelsonRibeiroJr/Projetos-Banco-de-Dados/tree/main/hospital-maissaudevoce) | Uniasselvi — Experiência Profissional: Banco de Dados Relacional (2026) | PostgreSQL, SQL | ✅ Concluído |
 | Projetos Python | Análise exploratória e automação | Python (pandas) | 🔜 Em breve |
 
 ---
